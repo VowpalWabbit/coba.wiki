@@ -1,6 +1,6 @@
 To help new users get started quickly we've provided an [example project](https://github.com/VowpalWabbit/coba/tree/master/examples) in our repo. 
 
-It might seem like there is a lot in that directory but we'll walk you through each piece of it and promise it isn't as scary as it looks at first.
+It might seem like a lot at first but we'll walk you through each piece of it and promise it isn't as scary as it looks at first.
 
 1. To start we assume that you have your own copy of the example directory locally. You can download just the example directory [here](https://downgit.github.io/#/home?url=https://github.com/VowpalWabbit/coba/tree/master/examples).
 
