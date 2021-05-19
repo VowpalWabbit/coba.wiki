@@ -6,7 +6,7 @@ class Learner(ABC):
 
     @property
     def family(self) -> str:
-        """The algorithm family of the learner. This value is used for documentation/descriptive purposes only.
+        """The algorithm family of the learner. This value is used for documentation/descriptive purposes only."""
         ...
 
     @property
