@@ -11,5 +11,5 @@ Coba can be installed via `pip install coba` and a quick start project is provid
 * Custom Simulations
   * Coba Sparse Context
 * Coba Extensions
-   * Coba Learners
    * Coba Interfaces
+   * Coba Registry
