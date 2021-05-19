@@ -6,19 +6,22 @@ It might seem like a lot at first but we'll walk you through each piece of it an
 
 1. To start we assume that you have your own copy of the example directory locally. You can download just the example directory [here](https://downgit.github.io/#/home?url=https://github.com/VowpalWabbit/coba/tree/master/examples).
 
-2. Once you have your own local copy of the example directory open up your preferred command line tool and navigate to the directory
+2. Once you have your own local copy of the example directory open up your preferred command line tool and navigate to the directory.
+
+      [[images/navigate.png|width=300px]]
 
 3. Next we need to make sure you have all the dependencies required for this example. We've provided a conda environment file that will install these dependencies via `conda env create -f environment.yml`. Once you've created the environment run `conda activate coba_example` to activate it.
 
-4. Now you're ready to run the example benchmark. Type `python bakeoff.py` into your command line and watch the magic (it may take a minute to finish).
+      [[images/conda_create.png|width=550px]]
 
-[[images/first_benchmark.png|width=500px]]
+4. Now you're ready to run the example benchmark. Type `python bakeoff.py` into your command line and watch the magic.
+
+      [[images/first_benchmark.png|width=550px]]
 
 5. Once the benchmark finishes running you should see the following simple matplotlib plot summarizing the results.
 
 [[images/first_plot.png]]
-
-6. That plot is just the tip of the iceberg. Further down we'll talk about more advanced analysis, but before we do that we'd like to take a brief moment to talk about everything that just happened when you ran the bakeoff script.
+6. This is just the tip of the iceberg. Feel free to close that plot, all the results have been saved. Further down we'll talk about more advanced analysis, but before we do that we'd like to take a brief moment to talk about everything that just happened when you ran the bakeoff script.
 
 # What just happened?
 
