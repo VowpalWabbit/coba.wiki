@@ -65,7 +65,7 @@ It might seem a little overkill to define a whole class for rewards so we'd like
 
 ## Sparse Simulations
 
-If you'd like to implement a simulation with sparse representation we rely on a simple convention. Nothing requires that you follow this, but all out of the box Learners provided by coba assume this. A context with sparse data should have two tuples, the first tuple contains the "column index" for each of the sparse values. The second tuple contains all the values for each "sparse index". We realize this isn't perfect and welcome contributions to improve this functionality.
+If you'd like to implement a simulation with sparse representation we rely on a simple convention. Nothing requires that you follow this, but all out-of-the-box Learners provided by coba assume this. A context with sparse data should have two tuples, the first tuple contains the "column index" for each of the sparse values. The second tuple contains all the values for each "sparse index". We realize this isn't perfect and welcome contributions to improve this functionality.
 
 # Referencing a Custom Simulation in a Benchmark File
 
