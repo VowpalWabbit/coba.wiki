@@ -69,27 +69,34 @@ If you'd like to implement a simulation with sparse representation we rely on a 
 
 # Referencing a Custom Simulation in a Benchmark File
 
-Once you've created your custom simulation you'll like want to use it in a Benchmark configuration file. 
+Once you've created your custom simulation you'll likely want to use it in a Benchmark configuration file. 
 
-To do this all you have to do is register your simulation with coba. This can be done in one of two ways.
+To do this you need to do two things:
+1. Wrap your simulation in a source interface (in fact you could even create your custom simulation as a source to begin with)
+2. Register your source interface with coba
 
-Method one uses a decorator to implicitly register your class.
+Wrapping your simulation in a source interface looks like the following:
+
+```python
+class MyCustomSimulationSource:
+    def read(self) -> Simulation:
+        return MyCustomSimulation()
+```
+
+Then registering your simulation source with coba can either be done implicitly via a decorator.
 ```python
 from coba.registry import coba_registry_class
 
-@coba_registry_class("MyCustomSimulationName")
-class MyCustomSimulation:
-...
+@coba_registry_class("MyCustomSimulation")
+class MyCustomSimulationSource:
+    ...
 ```
 
-Method two uses direct registration.
+Or it can be registered explicitly using the CobaRegistry.
 ```python
 from coba.registry import CobaRegistry
 
-class MyCustomSimulation:
-...
-
-CobaRegistry.register("MyCustomSimulationName", MyCustomSimulation)
+CobaRegistry.register("MyCustomSimulation", MyCustomSimulationSource)
 ```
 
 Once you've registered your class you are free to use it in a benchmark configuration file.
