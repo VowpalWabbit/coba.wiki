@@ -53,7 +53,7 @@ In order to do in-depth analysis we can turn the results of our benchmark execut
 
 We can use these dataframes in Jupyter notebook to look at performance for specific data sets or for specific learners. 
 
-We've provided an example notebook of this which looks at the performance of our learners on each of the underlying data sets.
+We've provided an example notebook which looks at the performance of our learners on each of the underlying data sets.
 
 # A longer benchmark
 
