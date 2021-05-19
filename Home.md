@@ -7,9 +7,5 @@ Coba can be installed via `pip install coba` and a quick start example is provid
 * Coba Quick Start
 * Custom Learners
 * Custom Simulations
-  * Coba Sparse Context
 * Custom Benchmark Files
 * Coba Configuration
-* Coba Extensions
-   * Coba Interfaces
-   * Coba Registry
