@@ -51,7 +51,7 @@ It might seem like a lot at first but we'll walk you through each piece of it an
 
 # A longer benchmark
 
-The benchmark we ran above is incredibly short. What if we want to run a more demanding test? We've provided such an example in `benchmark_long.json`. To run this benchmark all you have to do to is edit `line 29` and `line 33` in `bakeoff.py`. Then you can run `bakeoff.py` again. Be warned, this longer benchmark may take a few hours to run. For more information on how to create your own benchmark files see **here**.
+The benchmark we ran above is incredibly short. What if we want to run a more demanding test? We've provided such an example in `benchmark_long.json`. To run this benchmark all you have to do to is edit `line 29` and `line 33` in `bakeoff.py`. Then you can run `bakeoff.py` again. Be warned, this longer benchmark may take a few hours to run. For more information on how to create your own benchmark files see [here](https://github.com/VowpalWabbit/coba/wiki/Custom-Benchmark).
 
 # Configuring Coba
 
