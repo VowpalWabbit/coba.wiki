@@ -20,22 +20,41 @@ It might seem like a lot at first but we'll walk you through each piece of it an
 
 5. Once the benchmark finishes running you should see the following simple matplotlib plot summarizing the results.
 
-[[images/first_plot.png]]
-6. This is just the tip of the iceberg. Feel free to close that plot, all the results have been saved. Further down we'll talk about more advanced analysis, but before we do that we'd like to take a brief moment to talk about everything that just happened when you ran the bakeoff script.
+      [[images/first_plot.png|width=700px]]
+
+6. This is just the tip of the iceberg. Once you're done looking at the plot feel free to close it. All the important data has already been saved. Further down we'll talk about more advanced analysis, but before we do that we'd like to take a brief moment to talk about everything that just happened when you ran the bakeoff script.
 
 # What just happened?
 
-7. When you ran the bakeoff script several things happened all at once:
-    * First, coba opened up 'benchmark_short.json' a configuration file that contains all the directions coba needs to reproduce the benchmark.
-    * Second, coba downloaded 3 data sets from openml.org for use in the benchmark (openml.org can be a little touchy so hopefully you had no problems here).
-    * 
+7. When you ran the bakeoff script several things happened in the following order:
+    1. Coba looked in several search paths for a `.coba` file to configure how it runs (look at the .coba file in the project)
+    2. Coba opened up the 'benchmark_short.json' file and followed the directions it contained for to create the benchmark (feel free to look at this file too).
+    3. Coba downloaded 3 data sets from openml.org for use in the benchmark (openml.org can be a little touchy so hopefully you had no problems here).
+    4. Coba cached the downloaded data sets from the benchmark in a new .coba_cache folder now contained in the example directory
+    5. Coba evaluated 6 Learners on the benchmark and wrote the results of these evaluations to 'benchmark_short.log'
+
+8. How did coba know to do all this? The first item in the list happens automatically, the rest came from code in `bakeoff.py`.
+
+9. Let's look at `bakeoff.py` together to see how the above steps were coded.
+
+      [[images/bakeoff_py.png|width=700px]]
+
+10. We can see on lines 19-26 where the six learners were defined. This is where you could add your own learners.
+
+11. On line 29 we can see where we define which benchmark configuration file to use to create our benchmark. It is also possible to define benchmarks procedurally in code though we recommend using the file format. Benchmark files are easier to save, share and modify than the coding interface.
+
+12. On line 33 we can see exactly where we evaluate our learners. We can also see here were we define the file where the results will be saved.
+
+13. Finally, on line 37 we can see where we told coba to create final summary plot which we already saw.
 
 # In depth analysis
 
-Coba itself has almost no dependencies out of the box. However, to use some of the basic contextual bandit learners we provide, and do analysis on the results, there are a number of packages that are nice to have. To run the code in this example you'll need Python 3.6+, Matplotlib, Pandas, VowpalWabbit and Jupyter Notebook. We've provided a Conda requirement file that will create a Conda environment for you with all these packages.
-
-3. To run the code in the example project you'll need to have the follow
-
-If you've already cloned the repo to your local machine you should have the example code already. If you haven't cloned the repo we suggest that you either do that now or download the example directory directly from . 
-
 # A longer benchmark
+
+The benchmark we ran above is incredibly short. What if we want to run a more demanding test? We've provided such an example in `benchmark_long.json`. To run this benchmark all you have to do to is edit `line 29` and `line 33` in `bakeoff.py`. Then you can run `bakeoff.py` again. Be warned, this longer benchmark may take a few hours to run. For more information on how to create your own benchmark files see **here**.
+
+# Configuring Coba
+
+Coba is highly configurable using the `.coba` configuration file. For more information on how to leverage this functionality see **here**.
+
+# Extending Coba
