@@ -55,4 +55,4 @@ The benchmark we ran above is incredibly short. What if we want to run a more de
 
 # Configuring Coba
 
-Coba is highly configurable using the `.coba` configuration file. For more information on how to leverage this functionality see **here**.
+Coba is highly configurable using the `.coba` configuration file. For more information on how to leverage this functionality see [here](https://github.com/VowpalWabbit/coba/wiki/Coba-Configuration).
