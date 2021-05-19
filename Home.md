@@ -8,8 +8,8 @@ Coba can be installed via `pip install coba` and a quick start project is provid
 * Coba Configuration
 * Coba Benchmark Files
 * Custom Learners
-  * Coba Sparse Context
 * Custom Simulations
+  * Coba Sparse Context
 * Coba Extensions
    * Coba Learners
    * Coba Interfaces
