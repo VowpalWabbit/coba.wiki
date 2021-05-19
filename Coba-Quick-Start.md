@@ -49,6 +49,12 @@ It might seem like a lot at first but we'll walk you through each piece of it an
 
 # In depth analysis
 
+In order to do in-depth analysis we can turn the results of our benchmark execution into three pandas data frames: Learners, Simulations, Rewards.
+
+We can use these dataframes in Jupyter notebook to look at performance for specific data sets or for specific learners. 
+
+We've provided an example notebook of this which looks at the performance of our learners on each of the underlying data sets.
+
 # A longer benchmark
 
 The benchmark we ran above is incredibly short. What if we want to run a more demanding test? We've provided such an example in `benchmark_long.json`. To run this benchmark all you have to do to is edit `line 29` and `line 33` in `bakeoff.py`. Then you can run `bakeoff.py` again. Be warned, this longer benchmark may take a few hours to run. For more information on how to create your own benchmark files see [here](https://github.com/VowpalWabbit/coba/wiki/Custom-Benchmark).
