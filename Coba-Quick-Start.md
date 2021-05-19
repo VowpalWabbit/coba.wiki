@@ -12,7 +12,11 @@ It might seem like a lot at first but we'll walk you through each piece of it an
 
 4. Now you're ready to run the example benchmark. Type `python bakeoff.py` into your command line and watch the magic (it may take a minute to finish).
 
-5. Once the benchmark finishes running you should see a simple matplotlib plot showing a summary of the results. 
+[[images/first_benchmark.png|width=500px]]
+
+5. Once the benchmark finishes running you should see the following simple matplotlib plot summarizing the results.
+
+[[images/first_plot.png]]
 
 6. That plot is just the tip of the iceberg. Further down we'll talk about more advanced analysis, but before we do that we'd like to take a brief moment to talk about everything that just happened when you ran the bakeoff script.
 
