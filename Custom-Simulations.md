@@ -21,29 +21,104 @@ class Simulation:
         ...    
 ```
 
-As can be seen above the simulation interface relies on two more interfaces which are equally simple:
+As can be seen above the simulation interface relies on two more interfaces which are equally simple.
+
+## Interaction Interface
 
 ```python
+class Interaction:
+    """The interaction interface."""
+
+    @property
+    def key(self) -> Key:
+        """A unique key identifying the interaction."""
+        ...
+
+    @property
+    def context(self) -> Optional[Context]:
+        """The interaction's context description."""
+        ...
+
+    @property
+    def actions(self) -> Sequence[Action]:
+        """The interaction's available actions."""
+        ...
 ```
+
+While we describe Interaction as an interface here in practice we recommend that you use coba's `coba.simulations.Interaction` implementation in your code.
+
+## Reward Interface
 
 ```python
 class Reward:
-    "The reward interface."
+    """The reward interface."""
 
     def observe(self, choices: Sequence[Tuple[Key,Context,Action]] ) -> Sequence[float]:
         """Given a sequence of interaction keys, contexts, and selected actions return a sequence of reward values."""
         ...
 ```
 
-```python
-class Reward:
-    "The reward interface."
-
-    def observe(self, choices: Sequence[Tuple[Key,Context,Action]] ) -> Sequence[float]:
-        """Given a sequence of interaction keys, contexts, and selected actions return a sequence of reward values."""
-        ...
-```
-
-
+It might seem a little overkill to define a whole class for rewards so we'd like to briefly explain our two reasons for this:
+1. We wanted to support queries on rewards for truly interactive situations where the rewards may not be known in advance.
+2. We wanted to support batches of reward queries in case a reward lookup was costly (e.g., having to make an HttpRequest).
+3. We wanted our rewards to be Picklable for multiprocess. This ruled alternative implementations such as functional programming which doesn't pickle well.
 
 # Referencing a Custom Simulation in a Benchmark File
+
+Once you've created your custom simulation you'll like want to use it in a Benchmark configuration file. 
+
+To do this all you have to do is register your simulation with coba. This can be done in one of two ways.
+
+Method one uses a decorator to implicitly register your class.
+```python
+from coba.registry import coba_registry_class
+
+@coba_registry_class("MyCustomSimulationName")
+class MyCustomSimulation:
+...
+```
+
+Method two uses direct registration.
+```python
+from coba.registry import CobaRegistry
+
+class MyCustomSimulation:
+...
+
+CobaRegistry.register("MyCustomSimulationName", MyCustomSimulation)
+```
+
+Once you've registered your class you are free to use it in a benchmark configuration file.
+```json
+{
+    "simulations": [
+        ["MyCustomSimulationName", { "Take": 300 } ]
+    ]
+}
+```
+
+You can even pass values to your simulation's constructor in one of the following ways:
+
+```json
+{
+    "simulations": [
+        [ {"MyCustomSimulationName": ["arg1","arg2"] } , { "Take": 300 } ]
+    ]
+}
+```
+
+```json
+{
+    "simulations": [
+        [ {"MyCustomSimulationName": {"kwargs1":1} } , { "Take": 300 } ]
+    ]
+}
+```
+
+```json
+{
+    "simulations": [
+        [ {"MyCustomSimulationName": ["arg1","arg2"], "kwargs": { "kwargs1":1 } }, { "Take": 300 } ]
+    ]
+}
+```
