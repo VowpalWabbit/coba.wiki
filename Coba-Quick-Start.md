@@ -2,6 +2,8 @@ To help new users get started quickly we've provided an [example project](https:
 
 It might seem like a lot at first but we'll walk you through each piece of it and promise it isn't as scary as it looks at first.
 
+# Running your first benchmark
+
 1. To start we assume that you have your own copy of the example directory locally. You can download just the example directory [here](https://downgit.github.io/#/home?url=https://github.com/VowpalWabbit/coba/tree/master/examples).
 
 2. Once you have your own local copy of the example directory open up your preferred command line tool and navigate to the directory
@@ -14,15 +16,19 @@ It might seem like a lot at first but we'll walk you through each piece of it an
 
 6. That plot is just the tip of the iceberg. Further down we'll talk about more advanced analysis, but before we do that we'd like to take a brief moment to talk about everything that just happened when you ran the bakeoff script.
 
+# What just happened?
+
 7. When you ran the bakeoff script several things happened all at once:
     * First, coba opened up 'benchmark_short.json' a configuration file that contains all the directions coba needs to reproduce the benchmark.
     * Second, coba downloaded 3 data sets from openml.org for use in the benchmark (openml.org can be a little touchy so hopefully you had no problems here).
     * 
 
-
+# In depth analysis
 
 Coba itself has almost no dependencies out of the box. However, to use some of the basic contextual bandit learners we provide, and do analysis on the results, there are a number of packages that are nice to have. To run the code in this example you'll need Python 3.6+, Matplotlib, Pandas, VowpalWabbit and Jupyter Notebook. We've provided a Conda requirement file that will create a Conda environment for you with all these packages.
 
 3. To run the code in the example project you'll need to have the follow
 
 If you've already cloned the repo to your local machine you should have the example code already. If you haven't cloned the repo we suggest that you either do that now or download the example directory directly from . 
+
+# A longer benchmark
