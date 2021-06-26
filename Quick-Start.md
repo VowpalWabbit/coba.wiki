@@ -4,9 +4,9 @@ It might seem like a lot at first but we'll walk you through each piece of it an
 
 # Running your first benchmark
 
-1. To start we assume that you have your own copy of the example directory locally. You can download just the example directory [here](https://downgit.github.io/#/home?url=https://github.com/VowpalWabbit/coba/tree/master/examples).
+1. To start we assume you have your own local copy of the example directory. You can download the directory [here](https://downgit.github.io/#/home?url=https://github.com/VowpalWabbit/coba/tree/master/examples).
 
-2. Once you have your own local copy of the example directory open up your preferred command line tool and navigate to the directory.
+2. Once you have a local copy of the example directory open up your preferred command line tool and navigate to the directory.
 
       [[images/navigate.png|width=300px]]
 
