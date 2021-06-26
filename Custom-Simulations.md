@@ -65,7 +65,7 @@ It might seem a little overkill to define a whole class for rewards so we'd like
 
 ## Sparse Simulations
 
-If you'd like to implement a simulation with sparse representation all you have to do is use a dictionary to represent your context or action features.
+If you'd like to implement a simulation with sparse representation all you have to do is use a dictionary to represent your context or action features. On the learner side, if your learner is expecting a fixed sized vector or matrix we recommend you look at sklearn's [FeatureHasher](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.FeatureHasher.html) to convert dictionaries into sparse vectors/matrices of fixed size.
 
 # Referencing a Custom Simulation in a Benchmark File
 
