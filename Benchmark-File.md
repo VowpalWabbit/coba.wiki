@@ -1,16 +1,15 @@
-The heart of coba is being able to define benchmarks in separate, configurable files. This makes it easy to share benchmarks and version them when running experiments. Before we dive into the benchmark configuration file we're going to start with the high level concept behind the format we provide.
+Coba supports benchmark definitions in configurable json files. This makes it easy to share benchmarks and version them when running experiments. Before we dive into the benchmark configuration file we're going to start with the high level concept behind the format we provide.
 
 # Pipelines
 
-At a high level the benchmark configuration file defines a collection of pipelines. Pipelines are created from sequences of:
+The benchmark configuration file defines a collection of pipelines. A pipeline is a sequences of pipes. There are two kinds of pipes:
 1. Source pipes -- always go at the beginning of pipelines
-2. Transformation pipes -- always follow a source pipe or another transformation pipe
+2. Filter pipes -- always follow a source pipe or another filter pipe and apply a transformation
 
 # Configuration File
+A benchmark configuration file simply defines a collection of pipelines that produce simulations.
 
-With the idea of pipelines in mind the goal of a benchmark configuration file can be seen as simply defining a collection of pipelines that produce simulations.
-
-To make this concrete let's take a quick look at a very simple configuration file.
+To make this concrete consider the following very simple configuration file.
 
 ```json
 {
@@ -46,7 +45,7 @@ Awesome! But this might get a little wordy if we want to source a lot of openml 
 
 ## Transformation Syntax
 
-This is great but each of these data sets may be of a different length so it would be nice if we could specify how many examples we want. To do this we can add a "Take" transformation pipe onto our pipelines. It's important to note here the additional list. When defining a pipeline with multiple pipes we need to have a list within a list. The outer list are our pipelines and the inner list are the pipes in each pipeline. All together this looks like:
+This is great but each of these data sets may be of a different length so it would be nice if we could specify how many examples we want. To do this we can add a "Take" filter onto our pipeline. When defining a pipeline with multiple pipes we must use a list inside our outer list. The outer list contains the pipelines and the inner list contains the pipes in each pipeline. All together this looks like:
 
 ```json
 {
@@ -75,7 +74,7 @@ There is one last piece convenience syntax provided for benchmark definitions, v
 
 * `{ "OpenmlSimulation": <data_set_id> }`
 
-# Complete List of Simulation Transformations
+# Complete List of Simulation Filters
 
 * `{ "Take": <# of interactions> }` -- reduces a simulation down to a fixed number of interactions
 * `{ "Shuffle": <seed to use when shuffling> }` -- shuffles the interactions in a simulation into a different order
