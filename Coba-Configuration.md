@@ -5,7 +5,7 @@ Coba supports high-level configuration via a `.coba` configuration file. Here is
     "api_keys" : { "openml": null },
     "cacher"   : { "DiskCacher"  : "~/.coba_cache/" },
     "logger"   : { "IndentLogger": "ConsoleSink" },
-    "benchmark": { "processes": 1, "maxtasksperchild": null, "group_by":"source"}
+    "benchmark": { "processes": 1, "maxtasksperchild": null, "chunk_by":"source"}
 }
 ```
 
@@ -42,6 +42,6 @@ The benchmark configuration determines how benchmarks are evaluated and supports
 
 * `"processes": >=1` -- how many processes to use during evaluation
 * `"maxtasksperchild": < null or >=1 > ` -- how many simulations in a process before restarting the process (useful to protect against memory leaks)
-* `"group_by": <"none" or "source">` -- how to group simulations and learners when passing tasks to processes (only matters when using more than 1 process)
+* `"chunk_by": <"none","source","task">` -- how to chunk simulations and learners when passing to processes (only matters when using more than 1 process)
 
 You can define how many processes you'd like to run and how you'd like to batch simulations for running on those processes. For example, imagine you have a very resource intensive simulation source in your Benchmark file then you'd likely want to group by source so that source is only loaded one time and all simulations and learners are evaluated on it before unloading it. On the other hand, if you have a resource intensive Learner you'd likely want to group by none so that your learner will run in parallel on all simulations regardless of their source.
