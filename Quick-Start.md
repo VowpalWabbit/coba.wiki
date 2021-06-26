@@ -30,4 +30,4 @@ Go ahead and open up '.\scripts\First Script.py'. We've worked hard to keep Coba
 
 # Going Deeper
 
-If you'd like to learn more we've provided several jupyter notebooks walking through code examples to demonstrate how to use Coba to its maximum potential. We have even provided a hosted environment on mybinder where you can play with these notebooks in your browser ([here](https://mybinder.org/v2/gh/VowpalWabbit/Coba/HEAD?filepath=examples)).
+If you'd like to learn more we've provided several jupyter notebooks walking through code examples to demonstrate how to use Coba to its maximum potential. We have even provided a hosted environment on mybinder where you can play with these notebooks in your browser ([here](https://mybinder.org/v2/gh/VowpalWabbit/Coba/HEAD?filepath=examples/notebooks)).
