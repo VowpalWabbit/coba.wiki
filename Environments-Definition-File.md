@@ -2,7 +2,7 @@ Coba supports configurable Environment definition files. This makes it easy to s
 
 # Pipelines
 
-The key organizing concept for Environment definitions is a pipeline architecture. Environments are defined using a sequence of operations (pipes).
+The key organizing concept for Environment definitions is a pipeline architecture. 
 
 There are two kinds of pipes:
 1. Source pipes -- always go at the beginning of pipelines
