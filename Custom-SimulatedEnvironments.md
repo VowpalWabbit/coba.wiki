@@ -51,9 +51,6 @@ CobaRegistry.register("MyCustomSimulation", MyCustomSimulationSource)
     ]
 }
 ```
-
-You can even pass values to your simulation's constructor in one of the following ways:
-
 ```json
 {
     "environments": [
