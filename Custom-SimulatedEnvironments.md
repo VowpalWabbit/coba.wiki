@@ -43,7 +43,7 @@ class MyCustomSimulation(SimulatedEnvironment):
 CobaRegistry.register("MyCustomSimulation", MyCustomSimulationSource)
 ```
 
-Once you've registered your class you are free to use it in a definition file.
+# definition file usage
 ```json
 {
     "environments": [
