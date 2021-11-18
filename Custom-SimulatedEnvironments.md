@@ -43,7 +43,7 @@ class MyCustomSimulation(SimulatedEnvironment):
 CobaRegistry.register("MyCustomSimulation", MyCustomSimulationSource)
 ```
 
-# definition file usage
+## definition file usage
 ```json
 {
     "environments": [
