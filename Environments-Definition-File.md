@@ -10,7 +10,7 @@ There are two kinds of pipes:
 
 # Variables
 
-Environment definition files support variables so that code doesn't have to be duplicated. Variables refer to pipes and can be placed in any pipeline.
+Definition files also support variables. Variables refer to pipes and can be placed in any pipeline.
 
 # Definition File
 
