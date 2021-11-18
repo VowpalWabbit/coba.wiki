@@ -1,4 +1,4 @@
-Creating custom SimulatedEnvironments for use in coba is incredibly easy. Below we'll talk about two pertinent issues:
+Creating custom Environments for use in coba is incredibly easy. Below we'll talk about two pertinent issues:
 1. The SimulatedEnvironment interface you need to match for your custom simulation
 2. How to make it so you can reference your custom simulation in an Environment definition file
 
