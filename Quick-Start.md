@@ -2,7 +2,7 @@ To help new users get started quickly we've provided an [example project](https:
 
 It might seem like a lot at first but we'll walk you through each piece of it and promise it isn't as scary as it looks at first.
 
-# Running your first benchmark
+# Running your first Experiment
 
 1. To start we assume you have your own local copy of the example directory. You can download the directory [here](https://downgit.github.io/#/home?url=https://github.com/VowpalWabbit/coba/tree/master/examples).
 
@@ -14,19 +14,19 @@ It might seem like a lot at first but we'll walk you through each piece of it an
 
       [[images/conda_create.png|width=550px]]
 
-4. Now you're ready to run the example benchmark. Type python '.\scripts\First Script.py' into your command line and watch the magic.
+4. Now you're ready to run the example experiment. Type python '.\scripts\First Script.py' into your command line and watch the magic.
 
       [[images/first_benchmark.png|width=550px]]
 
-5. Once the benchmark finishes running you should see the following simple matplotlib plot summarizing the results.
+5. Once the Experiment finishes running you should see the following simple matplotlib plot summarizing the results.
 
       [[images/first_plot.png|width=700px]]
 
-6. This is just the tip of the iceberg. Once you're done looking at the plot feel free to close it. All the important data has already been saved. Further down we'll talk about more advanced analysis, but before we do that we'd like to take a brief moment to talk about everything that just happened when you ran the bakeoff script.
+6. When you're done looking at the plot feel free to close it.
 
 # What just happened?
 
-Go ahead and open up '.\scripts\First Script.py'. We've worked hard to keep Coba syntax and class names simple and readable. If that wasn't enough we've added documentation to each line of this script describing what each line does. You can use this script as a template to build from when you're ready to run your own experiments in coba.
+Go ahead and open up '.\scripts\First Script.py'. We've worked hard to make the Coba API simple and readable. Hopefully you can get a sense just by reading this file what is required to create Coba Experiments.
 
 # Going Deeper
 
