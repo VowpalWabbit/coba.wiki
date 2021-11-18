@@ -7,5 +7,5 @@ Coba can be installed via `pip install coba` and a quick start example is provid
 * [Quick Start](https://github.com/VowpalWabbit/coba/wiki/Quick-Start)
 * [Custom Learners](https://github.com/VowpalWabbit/coba/wiki/Custom-Learners)
 * [Custom Simulations](https://github.com/VowpalWabbit/coba/wiki/Custom-Simulations)
-* [Benchmark File](https://github.com/VowpalWabbit/coba/wiki/Benchmark-File)
+* [Environment Definition File](https://github.com/VowpalWabbit/coba/wiki/Benchmark-File)
 * [Coba Configuration](https://github.com/VowpalWabbit/coba/wiki/Coba-Configuration)
